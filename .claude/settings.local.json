@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import docx; print\\('python-docx OK'\\)\")",
+      "Bash(py --version)",
+      "Bash(npm list *)",
+      "PowerShell(C:\\\\Users\\\\FELIPE\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\python.exe --version 2>&1)",
+      "PowerShell(Get-Command pwsh, powershell -ErrorAction SilentlyContinue | Select-Object Name, Version; $PSVersionTable.PSVersion)",
+      "PowerShell(powershell.exe -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\FELIPE\\\\OneDrive - NTT DATA EMEAL\\\\Escritorio\\\\LINKEDIN\\\\agentic-sap-dashboard\\\\docs\\\\Generate-WordDoc.ps1\" 2>&1)",
+      "PowerShell($f = \"C:\\\\Users\\\\FELIPE\\\\OneDrive - NTT DATA EMEAL\\\\Escritorio\\\\LINKEDIN\\\\agentic-sap-dashboard\\\\docs\\\\MVP_BTP_Technical_Brief.docx\"; if \\(Test-Path $f\\) { $i = Get-Item $f; Write-Output \"$\\($i.Name\\)  |  $\\([math]::Round\\($i.Length/1KB, 0\\)\\) KB  |  $\\($i.LastWriteTime\\)\" } else { Write-Output \"NOT FOUND\" })"
+    ]
+  }
+}
